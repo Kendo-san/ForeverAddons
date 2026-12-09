@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T01:16:13Z",
+  "updated": "2026-12-09T02:05:14Z",
   "installer": {
     "version": "1.0",
     "url": "https://github.com/Kendo-san/ForeverAddons/releases/download/fai-v1.0/ForeverAddonInstaller.exe",
@@ -32,7 +32,8 @@
       "howToUse": "Click the swap button, use its key binding, or type /sfs. Right-click the button for settings, and type /sfs help for the help window.",
       "worksWith": "Optional: OpenMap",
       "whatsNew": "",
-      "credits": "By Claude (Anthropic) and K. Smith"
+      "credits": "By Claude (Anthropic) and K. Smith",
+      "savedData": "your saved weapons, marked fishing pools and all its settings"
     },
     {
       "folder": "LittleBlackBookForever",
@@ -58,7 +59,8 @@
       "howToUse": "Type /lbb, or click the little black book by the minimap.",
       "worksWith": "",
       "whatsNew": "",
-      "credits": "By Claude (Anthropic) and K. Smith"
+      "credits": "By Claude (Anthropic) and K. Smith",
+      "savedData": "your whole address book: contacts, groups and notes"
     },
     {
       "folder": "SimpleRaidMarkerForever",
@@ -84,7 +86,8 @@
       "howToUse": "Target someone and click a marker. Type /srm for settings. In a group you must be the leader or an assistant to place markers.",
       "worksWith": "",
       "whatsNew": "",
-      "credits": "By Claude (Anthropic) and K. Smith"
+      "credits": "By Claude (Anthropic) and K. Smith",
+      "savedData": "your marker layout, chat notes and settings"
     },
     {
       "folder": "TurnInLedger",
@@ -109,7 +112,8 @@
       "howToUse": "Open the world map (M or L) and click the yellow \"?\" tab on the quest log. Type /til for options.",
       "worksWith": "Optional: Questie (needed for turn-in NPCs and waypoints), TomTom",
       "whatsNew": "",
-      "credits": "By Claude (Anthropic) and K. Smith"
+      "credits": "By Claude (Anthropic) and K. Smith",
+      "savedData": "your Turn-In Ledger settings"
     },
     {
       "folder": "SimplePartySpotlightForever",
@@ -134,7 +138,8 @@
       "howToUse": "Join a party and it starts by itself. Click its on-screen button to turn it on or off, or type /sps config for settings. Works in the open world and cities (the game locks it in dungeons).",
       "worksWith": "",
       "whatsNew": "",
-      "credits": "By Claude (Anthropic) and K. Smith"
+      "credits": "By Claude (Anthropic) and K. Smith",
+      "savedData": "your Party Spotlight settings and button position"
     }
   ]
 }
