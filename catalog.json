@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "updated": "",
+  "installer": {
+    "version": "",
+    "url": "",
+    "sha256": "",
+    "page": "https://github.com/Kendo-san/ForeverAddons/releases"
+  },
+  "addons": [
+    {
+      "folder": "SimpleFishingSwapForever",
+      "title": "Simple Fishing Swap",
+      "tagline": "From the line to the fight in one click.",
+      "version": "",
+      "tag": "",
+      "zipUrl": "",
+      "sha256": "",
+      "size": 0,
+      "icon": "art/SimpleFishingSwapForever/icon.png",
+      "cover": "art/SimpleFishingSwapForever/cover.png",
+      "screenshots": [],
+      "description": "One button or key swaps your fishing pole and fishing gear for your weapons, and back again. If you're attacked while fishing, a big swap button appears in the middle of the screen: one click cancels your cast and puts your weapons back in your hands.",
+      "features": [
+        "Equips your best fishing pole plus any fishing hat, boots or gloves in your bags",
+        "Puts your own weapons and armor back on, even two identical weapons",
+        "Never equips a bind-on-equip item that isn't already soulbound",
+        "Big combat swap button and warning if you're attacked while holding your pole",
+        "Auto Lure, Water Walking buttons and fishing sound levels",
+        "Mark fishing pools on the map and share them with friends"
+      ],
+      "howToUse": "Click the swap button, use its key binding, or type /sfs. Right-click the button for settings, and type /sfs help for the help window.",
+      "worksWith": "Optional: OpenMap",
+      "whatsNew": "",
+      "credits": "By Claude (Anthropic) and K. Smith"
+    },
+    {
+      "folder": "LittleBlackBookForever",
+      "title": "Little Black Book Forever",
+      "tagline": "Your friends, one click away.",
+      "version": "",
+      "tag": "",
+      "zipUrl": "",
+      "sha256": "",
+      "size": 0,
+      "icon": "art/LittleBlackBookForever/icon.png",
+      "cover": "art/LittleBlackBookForever/cover.png",
+      "screenshots": [],
+      "description": "An address book for WoW: Forever. Add people once, then mail them, whisper them or invite them to your group with one click. It shows each contact's class and, for your Battle.net friends, their BattleTag.",
+      "features": [
+        "Mail, whisper or invite a contact with one click",
+        "Add people by name, from your target, your friends list or a right-click menu",
+        "Class icons that fill in by themselves as you meet people",
+        "Groups and notes, with your own alts added automatically",
+        "Fills in the mail recipient from your book",
+        "Brings your contacts across from Simple Contacts"
+      ],
+      "howToUse": "Type /lbb, or click the little black book by the minimap.",
+      "worksWith": "",
+      "whatsNew": "",
+      "credits": "By Claude (Anthropic) and K. Smith"
+    },
+    {
+      "folder": "SimpleRaidMarkerForever",
+      "title": "Simple Raid Marker",
+      "tagline": "Every marker, one click away.",
+      "version": "",
+      "tag": "",
+      "zipUrl": "",
+      "sha256": "",
+      "size": 0,
+      "icon": "art/SimpleRaidMarkerForever/icon.png",
+      "cover": "art/SimpleRaidMarkerForever/cover.png",
+      "screenshots": [],
+      "description": "A small 3x3 bar of raid target markers. Click a marker to put it on your target, or right-click it to place a world marker on the ground. The ninth button clears the marker.",
+      "features": [
+        "Skull, Cross, Moon and the rest, one click each",
+        "Optional numpad keys laid out like a real numpad (off unless you turn them on)",
+        "World markers with a right-click",
+        "A short chat note for each marker, sent when you place it",
+        "Rearrange the markers by dragging them",
+        "Adjustable transparency and a minimize button"
+      ],
+      "howToUse": "Target someone and click a marker. Type /srm for settings. In a group you must be the leader or an assistant to place markers.",
+      "worksWith": "",
+      "whatsNew": "",
+      "credits": "By Claude (Anthropic) and K. Smith"
+    },
+    {
+      "folder": "TurnInLedger",
+      "title": "Turn-In Ledger",
+      "tagline": "Every finished quest, ready to hand in.",
+      "version": "",
+      "tag": "",
+      "zipUrl": "",
+      "sha256": "",
+      "size": 0,
+      "icon": "art/TurnInLedger/icon.png",
+      "cover": "art/TurnInLedger/cover.png",
+      "screenshots": [],
+      "description": "Adds a Ready tab to the quest log on the world map. It lists only the quests you can turn in, grouped by zone, with who takes each one back and a button that sets a waypoint to them.",
+      "features": [
+        "A Ready tab with the number of quests waiting to be turned in",
+        "Shows the turn-in NPC and where to find them (with Questie)",
+        "One-click waypoint to the NPC, using the game's map pin or TomTom",
+        "Quest details, objectives and rewards in one panel",
+        "Leaves the rest of your quest log exactly as it was"
+      ],
+      "howToUse": "Open the world map (M or L) and click the yellow \"?\" tab on the quest log. Type /til for options.",
+      "worksWith": "Optional: Questie (needed for turn-in NPCs and waypoints), TomTom",
+      "whatsNew": "",
+      "credits": "By Claude (Anthropic) and K. Smith"
+    },
+    {
+      "folder": "SimplePartySpotlightForever",
+      "title": "Simple Party Spotlight",
+      "tagline": "Find your party in any crowd.",
+      "version": "",
+      "tag": "",
+      "zipUrl": "",
+      "sha256": "",
+      "size": 0,
+      "icon": "art/SimplePartySpotlightForever/icon.png",
+      "cover": "art/SimplePartySpotlightForever/cover.png",
+      "screenshots": [],
+      "description": "Makes your party members stand out in a busy city or a crowded quest area. A bobbing arrow in their class color floats over each of them, the leader gets gold chevrons, and every other player fades into the background.",
+      "features": [
+        "A class-colored arrow over each party member's head",
+        "Gold chevrons over the party leader",
+        "Party members' names in their class colors",
+        "Other players faded out, or hidden completely",
+        "An on-screen button to turn it on and off"
+      ],
+      "howToUse": "Join a party and it starts by itself. Click its on-screen button to turn it on or off, or type /sps config for settings. Works in the open world and cities (the game locks it in dungeons).",
+      "worksWith": "",
+      "whatsNew": "",
+      "credits": "By Claude (Anthropic) and K. Smith"
+    }
+  ]
+}
