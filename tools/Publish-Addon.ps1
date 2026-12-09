@@ -2,7 +2,8 @@
   Publish-Addon.ps1 - puts an addon's newest version into Ken's Forever Addon Installer.
 
   The masters live in the addon's own (private) repo:
-      <Repo>\store\<Folder>\store.json      title, tagline, description, features, how to use, what's new
+      <Repo>\store\<Folder>\store.json      title, tagline, description, features, how to use, what's new,
+                                            savedData (what uninstalling its settings loses)
       <Repo>\store\<Folder>\cover.png       1440x480 cover (made by tools\make_covers.py)
       <Repo>\store\<Folder>\icon.png        the addon's icon
       <Repo>\store\<Folder>\screenshots\    in-game screenshots (.png/.jpg), shown in file-name order
@@ -105,6 +106,7 @@ function Publish-One([string]$repoPath, [string]$folder) {
         worksWith   = $meta.worksWith
         whatsNew    = $meta.whatsNew
         credits     = $meta.credits
+        savedData   = $meta.savedData
     }
     if ($SkipUpload) {
         $old = $cat.addons | Where-Object folder -eq $folder
