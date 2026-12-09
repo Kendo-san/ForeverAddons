@@ -77,9 +77,9 @@ function Publish-One([string]$repoPath, [string]$folder) {
         $notes = if ($meta.whatsNew) { $meta.whatsNew } else { "$($meta.title) $ver for WoW: Forever." }
         gh release view $tag --repo $GitHubRepo *> $null
         if ($LASTEXITCODE -eq 0) {
-            gh release upload $tag $zip --repo $GitHubRepo --clobber
+            gh release upload $tag $zip --repo $GitHubRepo --clobber | Out-Host
         } else {
-            gh release create $tag $zip --repo $GitHubRepo --title "$($meta.title) $ver" --notes $notes
+            gh release create $tag $zip --repo $GitHubRepo --title "$($meta.title) $ver" --notes $notes --latest=false | Out-Host
         }
         if ($LASTEXITCODE -ne 0) { throw "gh release failed for $tag" }
     }
