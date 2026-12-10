@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T00:51:47Z",
+  "updated": "2026-12-10T02:42:43Z",
   "installer": {
     "version": "1.3",
     "url": "https://github.com/Kendo-san/ForeverAddons/releases/download/fai-v1.3/ForeverAddonInstaller.exe",
@@ -12,11 +12,11 @@
       "folder": "SimpleFishingSwapForever",
       "title": "Simple Fishing Swap",
       "tagline": "From the line to the fight in one click.",
-      "version": "2.20",
-      "tag": "sfs-forever-v2.20",
-      "zipUrl": "https://github.com/Kendo-san/ForeverAddons/releases/download/sfs-forever-v2.20/SimpleFishingSwapForever-v2.20.zip",
-      "sha256": "de38216e1104e9e44d42422b24972932a0919032437f5844c9a598aa813db439",
-      "size": 83834,
+      "version": "2.21",
+      "tag": "sfs-forever-v2.21",
+      "zipUrl": "https://github.com/Kendo-san/ForeverAddons/releases/download/sfs-forever-v2.21/SimpleFishingSwapForever-v2.21.zip",
+      "sha256": "6d5a712e5628085927ee8324faff8e8983e97665ebb80b2e7a42a3d51e0645e9",
+      "size": 85112,
       "icon": "art/SimpleFishingSwapForever/icon.png?v=7ecc6e95",
       "cover": "art/SimpleFishingSwapForever/cover.png?v=71cbb08a",
       "screenshots": [],
@@ -31,7 +31,7 @@
       ],
       "howToUse": "Click the swap button, use its key binding, or type /sfs. Right-click the button for settings, and type /sfs help for the help window.",
       "worksWith": "Optional: OpenMap",
-      "whatsNew": "",
+      "whatsNew": "2.21: the Icon layout setting shows a full preview, the developer's note is shown in gold, and warnings play at normal volume.",
       "credits": "By Claude (Anthropic) and K. Smith",
       "savedData": "your saved weapons, marked fishing pools and all its settings"
     },
