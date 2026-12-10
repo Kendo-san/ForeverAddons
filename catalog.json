@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T22:37:38Z",
+  "updated": "2026-12-10T00:47:22Z",
   "installer": {
     "version": "1.3",
     "url": "https://github.com/Kendo-san/ForeverAddons/releases/download/fai-v1.3/ForeverAddonInstaller.exe",
@@ -93,11 +93,11 @@
       "folder": "TurnInLedger",
       "title": "Turn-In Ledger",
       "tagline": "Every finished quest, ready to hand in.",
-      "version": "1.1",
-      "tag": "til-v1.1",
-      "zipUrl": "https://github.com/Kendo-san/ForeverAddons/releases/download/til-v1.1/TurnInLedger-v1.1.zip",
-      "sha256": "8a926323a1e37cb193f5780fa714e69676459b9cbd216dd791538896f74243ce",
-      "size": 26243,
+      "version": "1.2",
+      "tag": "til-v1.2",
+      "zipUrl": "https://github.com/Kendo-san/ForeverAddons/releases/download/til-v1.2/TurnInLedger-v1.2.zip",
+      "sha256": "ad80d60ab366ff276dc72e0a8ec4a0bee0709fad626847ed1cd4c002a4f3bbb2",
+      "size": 28623,
       "icon": "art/TurnInLedger/icon.png",
       "cover": "art/TurnInLedger/cover.png",
       "screenshots": [],
@@ -110,9 +110,9 @@
         "Quest details, objectives and rewards in one panel",
         "Leaves the rest of your quest log exactly as it was"
       ],
-      "howToUse": "Open the world map (M or L) and click the yellow \"?\" tab on the quest log. Type /til for options.",
+      "howToUse": "Open the world map (M or L) and click the Ready tab (the map with a yellow \"?\") on the quest log. Type /til or right-click a tab for options.",
       "worksWith": "Optional: Questie (needed for turn-in NPCs and waypoints), TomTom",
-      "whatsNew": "1.1: the Ready list is grouped by the zone where each quest is turned in, with your current zone first (an option switches back to the quest log's zones). Each quest now shows its XP, money and a green + when it also gives items.",
+      "whatsNew": "1.2: a new icon (a folded map with a yellow \"?\") on the Ready tab, in the AddOns list and here, and right-clicking either tab opens the options.",
       "credits": "By Claude (Anthropic) and K. Smith",
       "savedData": "your Turn-In Ledger settings"
     },
