@@ -13,7 +13,9 @@
       1. reads the version from <Folder>.toc and finds the matching dist zip
       2. copies the art and screenshots into this repo (art\<Folder>\)
       3. uploads the zip to a GitHub release here, tagged like the addon (e.g. lbb-v2.3)
-      4. updates catalog.json (text from store.json + version, download link, checksum, size)
+      4. updates catalog.json (text from store.json + version, download link, checksum, size);
+         picture addresses carry ?v=<fingerprint> so the installer's 12-hour picture cache
+         fetches a changed picture on its next start
       5. commits and pushes this repo (unless -NoPush)
   The installer reads catalog.json, so players see the update next time they open it.
 
@@ -38,6 +40,16 @@ $GitHubRepo = 'Kendo-san/ForeverAddons'
 $AllRepos = @(
     'C:\Projects\SimpleFishingSwap', 'C:\Projects\LittleBlackBookForever', 'C:\Projects\RaidMarkerForever',
     'C:\Projects\TurnInLedgerForever', 'C:\Projects\PartySpotlightForever')
+
+# Picture address with a fingerprint of its contents, e.g. art/TurnInLedger/icon.png?v=3f9a1c2e.
+# The installer caches pictures by address for 12 hours, so a changed picture needs a new address
+# to show up; GitHub ignores the ?v= part when serving the file.
+function Get-ArtUrl([string]$relative) {
+    $file = Join-Path $Here ($relative.Replace('/', [IO.Path]::DirectorySeparatorChar))
+    if (-not (Test-Path $file)) { return $relative }
+    $hash = (Get-FileHash $file -Algorithm SHA256).Hash.Substring(0, 8).ToLower()
+    return "$($relative)?v=$hash"
+}
 
 function Publish-One([string]$repoPath, [string]$folder) {
     $store = Join-Path $repoPath "store\$folder"
@@ -97,9 +109,9 @@ function Publish-One([string]$repoPath, [string]$folder) {
         zipUrl      = $url
         sha256      = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()
         size        = (Get-Item $zip).Length
-        icon        = "art/$folder/icon.png"
-        cover       = "art/$folder/cover.png"
-        screenshots = @($shots | ForEach-Object { "art/$folder/screenshots/$($_.Name)" })
+        icon        = Get-ArtUrl "art/$folder/icon.png"
+        cover       = Get-ArtUrl "art/$folder/cover.png"
+        screenshots = @($shots | ForEach-Object { Get-ArtUrl "art/$folder/screenshots/$($_.Name)" })
         description = $meta.description
         features    = @($meta.features)
         howToUse    = $meta.howToUse
