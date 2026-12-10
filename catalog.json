@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T00:47:22Z",
+  "updated": "2026-12-10T00:51:47Z",
   "installer": {
     "version": "1.3",
     "url": "https://github.com/Kendo-san/ForeverAddons/releases/download/fai-v1.3/ForeverAddonInstaller.exe",
@@ -17,8 +17,8 @@
       "zipUrl": "https://github.com/Kendo-san/ForeverAddons/releases/download/sfs-forever-v2.20/SimpleFishingSwapForever-v2.20.zip",
       "sha256": "de38216e1104e9e44d42422b24972932a0919032437f5844c9a598aa813db439",
       "size": 83834,
-      "icon": "art/SimpleFishingSwapForever/icon.png",
-      "cover": "art/SimpleFishingSwapForever/cover.png",
+      "icon": "art/SimpleFishingSwapForever/icon.png?v=7ecc6e95",
+      "cover": "art/SimpleFishingSwapForever/cover.png?v=71cbb08a",
       "screenshots": [],
       "description": "One button or key swaps your fishing pole and fishing gear for your weapons, and back again. If you're attacked while fishing, a big swap button appears in the middle of the screen: one click cancels your cast and puts your weapons back in your hands.",
       "features": [
@@ -44,8 +44,8 @@
       "zipUrl": "https://github.com/Kendo-san/ForeverAddons/releases/download/lbb-v2.3/LittleBlackBookForever-v2.3.zip",
       "sha256": "8b27dac4c1592ab2ed135b9633edf61782e9180a540b7d5ee1e3eae92d60c089",
       "size": 42488,
-      "icon": "art/LittleBlackBookForever/icon.png",
-      "cover": "art/LittleBlackBookForever/cover.png",
+      "icon": "art/LittleBlackBookForever/icon.png?v=e2f537f5",
+      "cover": "art/LittleBlackBookForever/cover.png?v=37a976e6",
       "screenshots": [],
       "description": "An address book for WoW: Forever. Add people once, then mail them, whisper them or invite them to your group with one click. It shows each contact's class and, for your Battle.net friends, their BattleTag.",
       "features": [
@@ -71,8 +71,8 @@
       "zipUrl": "https://github.com/Kendo-san/ForeverAddons/releases/download/srm-v1.3/SimpleRaidMarkerForever-v1.3.zip",
       "sha256": "04612d6af447320dea97d6dcbf6e478bc020bc61b9004e28365c2806329015c2",
       "size": 27008,
-      "icon": "art/SimpleRaidMarkerForever/icon.png",
-      "cover": "art/SimpleRaidMarkerForever/cover.png",
+      "icon": "art/SimpleRaidMarkerForever/icon.png?v=e222c19d",
+      "cover": "art/SimpleRaidMarkerForever/cover.png?v=b391bf04",
       "screenshots": [],
       "description": "A small 3x3 bar of raid target markers. Click a marker to put it on your target, or right-click it to place a world marker on the ground. The ninth button clears the marker.",
       "features": [
@@ -98,8 +98,8 @@
       "zipUrl": "https://github.com/Kendo-san/ForeverAddons/releases/download/til-v1.2/TurnInLedger-v1.2.zip",
       "sha256": "ad80d60ab366ff276dc72e0a8ec4a0bee0709fad626847ed1cd4c002a4f3bbb2",
       "size": 28623,
-      "icon": "art/TurnInLedger/icon.png",
-      "cover": "art/TurnInLedger/cover.png",
+      "icon": "art/TurnInLedger/icon.png?v=257bc3cc",
+      "cover": "art/TurnInLedger/cover.png?v=81c0964c",
       "screenshots": [],
       "description": "Adds a Ready tab to the quest log on the world map. It lists only the quests you can turn in, grouped by the zone where you hand them in, with who takes each one back, the XP and money each one gives, and a button that sets a waypoint to them.",
       "features": [
@@ -125,8 +125,8 @@
       "zipUrl": "https://github.com/Kendo-san/ForeverAddons/releases/download/sps-v1.7/SimplePartySpotlightForever-v1.7.zip",
       "sha256": "207c63f8d0f83a3781c26ac5f47b5f69f0266e8069f95a2678ae7b89109e9b5d",
       "size": 21046,
-      "icon": "art/SimplePartySpotlightForever/icon.png",
-      "cover": "art/SimplePartySpotlightForever/cover.png",
+      "icon": "art/SimplePartySpotlightForever/icon.png?v=792f8dd6",
+      "cover": "art/SimplePartySpotlightForever/cover.png?v=1d7b7a7a",
       "screenshots": [],
       "description": "Makes your party members stand out in a busy city or a crowded quest area. A bobbing arrow in their class color floats over each of them, the leader gets gold chevrons, and every other player fades into the background.",
       "features": [
