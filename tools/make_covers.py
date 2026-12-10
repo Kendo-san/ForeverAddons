@@ -1,4 +1,4 @@
-# make_covers.py - builds the cover art (cover.png, 1440x480) and the Turn-In Ledger icon
+# make_covers.py - builds the cover art (cover.png, 1440x480)
 # from HTML, into each addon's private repo: C:\Projects\<Repo>\store\<Folder>\ (the masters;
 # tools\Publish-Addon.ps1 copies them here to art\<Folder>\), in the style of the Simple Fishing Swap ad
 # (night blue #0B1A24, gold #E8B64C, Cinzel headings, Inter body, hand-drawn icons,
@@ -136,18 +136,8 @@ def card(ic, name, text, color, bg, border):
 def tile(ic, text):
     return f'<div class="tile">{svg(ic, GOLD, 24, 1.9)}{html.escape(text)}</div>'
 
-# Turn-In Ledger has no icon of its own: a ledger page with a gold "?" in the same style
-TIL_ICON = """<!doctype html><html><body style="margin:0;background:transparent">
-<svg width="128" height="128" viewBox="0 0 128 128">
- <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173246"/><stop offset="1" stop-color="#0B1A24"/></linearGradient></defs>
- <rect x="2" y="2" width="124" height="124" rx="20" fill="url(#g)" stroke="#2C5368" stroke-width="3"/>
- <path d="M30 22 h56 a8 8 0 0 1 8 8 v74 h-56 a8 8 0 0 1 -8 -8 z" fill="#F4E6C4"/>
- <path d="M30 96 a8 8 0 0 1 8 -8 h56" fill="none" stroke="#C9B48A" stroke-width="3"/>
- <path d="M94 34 h8" stroke="#7FD18B" stroke-width="5" stroke-linecap="round"/>
- <path d="M94 50 h8" stroke="#7FD18B" stroke-width="5" stroke-linecap="round"/>
- <path d="M51 47 a11 11 0 1 1 16.5 9.5 c-3.5 2 -5.5 4.5 -5.5 8.5 v2" fill="none" stroke="#C8901E" stroke-width="7" stroke-linecap="round"/>
- <circle cx="62" cy="78" r="4.2" fill="#C8901E"/>
-</svg></body></html>"""
+# Turn-In Ledger draws its own icon (game + store) with its repo's tools\Make-Icon.py, which
+# writes store\TurnInLedger\icon.png; covers just use that file, like the other addons.
 
 def render(html_path, png_path, w, h):
     subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
@@ -157,11 +147,6 @@ def render(html_path, png_path, w, h):
     print("rendered", png_path)
 
 def main(only):
-    if not only or "TurnInLedger" in only:
-        os.makedirs(store("TurnInLedger", "source"), exist_ok=True)
-        p = store("TurnInLedger", "source", "icon.html")
-        open(p, "w", encoding="utf-8").write(TIL_ICON)
-        render(p, store("TurnInLedger", "icon.png"), 128, 128)
     for folder, c in COVERS.items():
         if only and folder not in only:
             continue
