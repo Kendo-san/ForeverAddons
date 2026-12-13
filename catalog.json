@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T02:00:32Z",
+  "updated": "2026-12-13T02:07:13Z",
   "installer": {
-    "version": "1.4",
-    "url": "https://github.com/Kendo-san/ForeverAddons/releases/download/fai-v1.4/ForeverAddonInstaller.exe",
-    "sha256": "8fb5708432e89d73eecf8972a45e74640f9a5ca2b4d35d6545fcce4eff1ea59a",
-    "page": "https://github.com/Kendo-san/ForeverAddons/releases/tag/fai-v1.4"
+    "version": "1.5",
+    "url": "https://github.com/Kendo-san/ForeverAddons/releases/download/fai-v1.5/ForeverAddonInstaller.exe",
+    "sha256": "1ebdd4081fb88ac148641cdfd678937fb5590819d3d36f519d1a9a7d38ef92ac",
+    "page": "https://github.com/Kendo-san/ForeverAddons/releases/tag/fai-v1.5"
   },
   "addons": [
     {
