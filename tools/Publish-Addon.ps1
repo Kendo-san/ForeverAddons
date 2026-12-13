@@ -22,8 +22,8 @@
   The installer reads catalog.json, so players see the update next time they open it.
 
   Examples:
-      pwsh -File C:\Projects\ForeverAddons\tools\Publish-Addon.ps1 -Repo C:\Projects\LittleBlackBookForever
-      pwsh -File C:\Projects\ForeverAddons\tools\Publish-Addon.ps1 -Repo C:\Projects\SimpleFishingSwap -Folder SimpleFishingSwapForever
+      pwsh -File C:\Projects\ForeverAddons\tools\Publish-Addon.ps1 -Repo C:\Projects\WoW_Addons\LittleBlackBook\Forever
+      pwsh -File C:\Projects\ForeverAddons\tools\Publish-Addon.ps1 -Repo C:\Projects\WoW_Addons\SimpleFishingSwap\Forever -Folder SimpleFishingSwapForever
       ...\Publish-Addon.ps1 -All          (every addon listed in $AllRepos below)
 
   Needs: PowerShell 7 (pwsh), git, and gh signed in as Kendo-san.
@@ -40,9 +40,9 @@ $ErrorActionPreference = 'Stop'
 $Here = Split-Path -Parent $PSScriptRoot           # C:\Projects\ForeverAddons
 $GitHubRepo = 'Kendo-san/ForeverAddons'
 $AllRepos = @(
-    'C:\Projects\SimpleFishingSwap', 'C:\Projects\LittleBlackBookForever', 'C:\Projects\RaidMarkerForever',
-    'C:\Projects\TurnInLedgerForever', 'C:\Projects\PartySpotlightForever',
-    'C:\Projects\AuctionLedgerForever')
+    'C:\Projects\WoW_Addons\SimpleFishingSwap\Forever', 'C:\Projects\WoW_Addons\LittleBlackBook\Forever', 'C:\Projects\WoW_Addons\RaidMarker\Forever',
+    'C:\Projects\WoW_Addons\TurnInLedger\Forever', 'C:\Projects\WoW_Addons\PartySpotlight\Forever',
+    'C:\Projects\WoW_Addons\AuctionLedger\Forever')
 
 # Picture address with a fingerprint of its contents, e.g. art/TurnInLedger/icon.png?v=3f9a1c2e.
 # The installer caches pictures by address for 12 hours, so a changed picture needs a new address

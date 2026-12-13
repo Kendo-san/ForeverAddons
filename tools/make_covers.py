@@ -1,5 +1,5 @@
 # make_covers.py - builds the cover art (cover.png, 1440x480)
-# from HTML, into each addon's private repo: C:\Projects\<Repo>\store\<Folder>\ (the masters;
+# from HTML, into each addon's private repo: C:\Projects\WoW_Addons\<Name>\Forever\store\<Folder>\ (the masters;
 # tools\Publish-Addon.ps1 copies them here to art\<Folder>\), in the style of the Simple Fishing Swap ad
 # (night blue #0B1A24, gold #E8B64C, Cinzel headings, Inter body, hand-drawn icons,
 # no Blizzard art). Renders with headless Chrome.
@@ -9,13 +9,13 @@ import os, subprocess, sys, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROJECTS = os.path.dirname(ROOT)
-REPO = {"SimpleFishingSwapForever": "SimpleFishingSwap", "LittleBlackBookForever": "LittleBlackBookForever",
-        "SimpleRaidMarkerForever": "RaidMarkerForever", "TurnInLedger": "TurnInLedgerForever",
-        "SimplePartySpotlightForever": "PartySpotlightForever",
-        "AuctionLedgerForever": "AuctionLedgerForever"}
+REPO = {"SimpleFishingSwapForever": "SimpleFishingSwap", "LittleBlackBookForever": "LittleBlackBook",
+        "SimpleRaidMarkerForever": "RaidMarker", "TurnInLedger": "TurnInLedger",
+        "SimplePartySpotlightForever": "PartySpotlight",
+        "AuctionLedgerForever": "AuctionLedger"}
 
 def store(folder, *rest):
-    return os.path.join(PROJECTS, REPO[folder], "store", folder, *rest)
+    return os.path.join(PROJECTS, "WoW_Addons", REPO[folder], "Forever", "store", folder, *rest)
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 GOLD = "#E8B64C"
 
