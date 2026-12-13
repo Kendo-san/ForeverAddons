@@ -16,6 +16,7 @@ You can also download any addon's zip from [Releases](https://github.com/Kendo-s
 | Simple Raid Marker | A 3x3 bar of raid target markers |
 | Turn-In Ledger | A Ready tab on the quest log listing quests you can turn in |
 | Simple Party Spotlight | Class-colored arrows over your party in a crowd |
+| Auction Ledger Forever | Sold and unsold gold totals on your Auctions tab |
 
 ## What's in this repo
 

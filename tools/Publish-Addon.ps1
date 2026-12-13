@@ -39,7 +39,8 @@ $Here = Split-Path -Parent $PSScriptRoot           # C:\Projects\ForeverAddons
 $GitHubRepo = 'Kendo-san/ForeverAddons'
 $AllRepos = @(
     'C:\Projects\SimpleFishingSwap', 'C:\Projects\LittleBlackBookForever', 'C:\Projects\RaidMarkerForever',
-    'C:\Projects\TurnInLedgerForever', 'C:\Projects\PartySpotlightForever')
+    'C:\Projects\TurnInLedgerForever', 'C:\Projects\PartySpotlightForever',
+    'C:\Projects\AuctionLedgerForever')
 
 # Picture address with a fingerprint of its contents, e.g. art/TurnInLedger/icon.png?v=3f9a1c2e.
 # The installer caches pictures by address for 12 hours, so a changed picture needs a new address

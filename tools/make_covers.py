@@ -11,7 +11,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROJECTS = os.path.dirname(ROOT)
 REPO = {"SimpleFishingSwapForever": "SimpleFishingSwap", "LittleBlackBookForever": "LittleBlackBookForever",
         "SimpleRaidMarkerForever": "RaidMarkerForever", "TurnInLedger": "TurnInLedgerForever",
-        "SimplePartySpotlightForever": "PartySpotlightForever"}
+        "SimplePartySpotlightForever": "PartySpotlightForever",
+        "AuctionLedgerForever": "AuctionLedgerForever"}
 
 def store(folder, *rest):
     return os.path.join(PROJECTS, REPO[folder], "store", folder, *rest)
@@ -43,6 +44,9 @@ ICON = {
     "arrow":   '<path d="M12 21 v-10"/><path d="M6 11 l6 -7 l6 7 z"/>',
     "crown":   '<path d="M3 8 l4.5 4 l4.5 -7 l4.5 7 l4.5 -4 l-2 10 h-14 z"/>',
     "eye":     '<path d="M2 12 c3 -5 6.5 -7 10 -7 s7 2 10 7 c-3 5 -6.5 7 -10 7 s-7 -2 -10 -7 z"/><circle cx="12" cy="12" r="3"/>',
+    "coins":   '<ellipse cx="9" cy="6.5" rx="6" ry="2.8"/><path d="M3 6.5 v5 c0 1.5 2.7 2.8 6 2.8 s6 -1.3 6 -2.8 v-5"/><path d="M3 11.5 v5 c0 1.5 2.7 2.8 6 2.8 c1 0 2 -.1 2.8 -.4"/><circle cx="17" cy="16.5" r="4.5"/>',
+    "tag":     '<path d="M3.5 4 h8 l9 9 l-7.5 7.5 l-9.5 -9.5 z"/><circle cx="8" cy="8.5" r="1.4"/>',
+    "refresh": '<path d="M20 11 a8 8 0 0 0 -14.5 -3.5"/><path d="M5 3.5 v4.3 h4.3"/><path d="M4 13 a8 8 0 0 0 14.5 3.5"/><path d="M19 20.5 v-4.3 h-4.3"/>',
     "palette": '<path d="M12 3 a9 9 0 1 0 0 18 c1.5 0 2 -1 2 -2 c0 -1.5 -1 -1.8 -1 -3 c0 -1 .8 -1.8 2 -1.8 h2.5 a3.5 3.5 0 0 0 3.5 -3.5 c0 -4.3 -4 -7.7 -9 -7.7 z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/>',
 }
 
@@ -86,6 +90,13 @@ COVERS = {
     big=[("arrow", "Arrows", "A class-colored arrow over each member", "#7AA7FF", "#121F3A", "#26406A"),
          ("crown", "Leader", "Gold chevrons over the party leader", GOLD, "#2A2212", "#5A4A22")],
     tiles=[("palette", "Class-colored names"), ("eye", "Fade other players"), ("swap", "On-screen toggle")]),
+  "AuctionLedgerForever": dict(
+    title="Auction Ledger", accent="#E39A5B", icon="icon.png",
+    head='See the gold <em>coming your way.</em>',
+    sub="A live total of what's at the auction house right now.",
+    big=[("coins", "Sold", "On its way to your\u00a0mailbox\u00a0soon", "#7FD18B", "#14261A", "#2C4A33"),
+         ("tag", "Unsold", "What your items still listed would\u00a0bring\u00a0in", "#E39A5B", "#2A1D12", "#5A3D22")],
+    tiles=[("refresh", "Updates live"), ("eye", "Hover for full prices"), ("check", "Works with Auctionator")]),
 }
 
 PAGE = """<!doctype html><html><head><meta charset="utf-8">
