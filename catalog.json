@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T02:07:13Z",
+  "updated": "2026-12-13T02:07:32Z",
   "installer": {
     "version": "1.5",
     "url": "https://github.com/Kendo-san/ForeverAddons/releases/download/fai-v1.5/ForeverAddonInstaller.exe",
@@ -155,7 +155,8 @@
       "cover": "art/AuctionLedgerForever/cover.png?v=057ea8a6",
       "screenshots": [
         "art/AuctionLedgerForever/screenshots/1-totals.png?v=e26f3d38",
-        "art/AuctionLedgerForever/screenshots/2-tooltip.png?v=3b7c0ea1"
+        "art/AuctionLedgerForever/screenshots/2-tooltip.png?v=3b7c0ea1",
+        "art/AuctionLedgerForever/screenshots/3-tooltip.gif?v=76140424"
       ],
       "description": "Adds up what you have at the auction house right now, on the Auctions tab: sales on their way to your mailbox soon, items still up, and the income to expect after the auction house cut. It isn't a sales history: when the gold from a sale is mailed to you, that sale leaves the list and the Sold total goes down.",
       "features": [
