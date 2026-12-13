@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T02:46:38Z",
+  "updated": "2026-12-13T02:00:32Z",
   "installer": {
     "version": "1.4",
     "url": "https://github.com/Kendo-san/ForeverAddons/releases/download/fai-v1.4/ForeverAddonInstaller.exe",
@@ -141,6 +141,36 @@
       "whatsNew": "",
       "credits": "By Claude (Anthropic) and K. Smith",
       "savedData": "your Party Spotlight settings and button position"
+    },
+    {
+      "folder": "AuctionLedgerForever",
+      "title": "Auction Ledger Forever",
+      "tagline": "See the gold coming your way.",
+      "version": "1.3",
+      "tag": "alf-v1.3",
+      "zipUrl": "https://github.com/Kendo-san/ForeverAddons/releases/download/alf-v1.3/AuctionLedgerForever-v1.3.zip",
+      "sha256": "4a5cabbf9e29a2174e9bdc9a1a530e1155c5f904b52a556ca2862595b3095add",
+      "size": 13582,
+      "icon": "art/AuctionLedgerForever/icon.png?v=5a76c644",
+      "cover": "art/AuctionLedgerForever/cover.png?v=057ea8a6",
+      "screenshots": [
+        "art/AuctionLedgerForever/screenshots/1-totals.png?v=e26f3d38",
+        "art/AuctionLedgerForever/screenshots/2-tooltip.png?v=3b7c0ea1"
+      ],
+      "description": "Adds up what you have at the auction house right now, on the Auctions tab: sales on their way to your mailbox soon, items still up, and the income to expect after the auction house cut. It isn't a sales history: when the gold from a sale is mailed to you, that sale leaves the list and the Sold total goes down.",
+      "features": [
+        "Sold (not mailed to you yet) and unsold totals on one line, with the number of auctions in each",
+        "Amounts are what you receive after the auction house cut",
+        "Point at the line to see the full prices before the cut",
+        "Updates by itself while the tab is open",
+        "Tells you when a total isn't complete, instead of showing a wrong number",
+        "Never sends its own auction house searches"
+      ],
+      "howToUse": "Open the Auction House and click the Auctions tab. The totals are at the bottom, next to your money. Type /alf to print them in chat.",
+      "worksWith": "Auctionator",
+      "whatsNew": "1.3: the tooltip explains that Sold goes down as the gold is mailed to you, and the 5% cut is confirmed from a real sale.",
+      "credits": "By Claude (Anthropic) and K. Smith",
+      "savedData": ""
     }
   ]
 }
