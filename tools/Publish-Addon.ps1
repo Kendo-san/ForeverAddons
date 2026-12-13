@@ -6,7 +6,9 @@
                                             savedData (what uninstalling its settings loses)
       <Repo>\store\<Folder>\cover.png       1440x480 cover (made by tools\make_covers.py)
       <Repo>\store\<Folder>\icon.png        the addon's icon
-      <Repo>\store\<Folder>\screenshots\    in-game screenshots (.png/.jpg), shown in file-name order
+      <Repo>\store\<Folder>\screenshots\    in-game screenshots (.png/.jpg/.gif), shown in file-name order;
+                                            GIFs play in installer 1.5+ (older ones show the first frame):
+                                            aim for 10-15 s, up to 960 px wide, under 5 MB
   and the zip is the one made by that repo's Package-Addon.ps1:  <Repo>\dist\<Folder>-v<version>.zip
 
   This script:
@@ -81,8 +83,13 @@ function Publish-One([string]$repoPath, [string]$folder) {
     }
     Get-ChildItem (Join-Path $art 'screenshots') -File | Remove-Item
     $shots = @(Get-ChildItem (Join-Path $store 'screenshots') -File -ErrorAction SilentlyContinue |
-        Where-Object { $_.Extension -match '^\.(png|jpe?g)$' } | Sort-Object Name)
-    foreach ($s in $shots) { Copy-Item $s.FullName (Join-Path $art "screenshots\$($s.Name)") }
+        Where-Object { $_.Extension -match '^\.(png|jpe?g|gif)$' } | Sort-Object Name)
+    foreach ($s in $shots) {
+        Copy-Item $s.FullName (Join-Path $art "screenshots\$($s.Name)")
+        if ($s.Extension -eq '.gif' -and $s.Length -gt 5MB) {
+            Write-Warning ("{0} is {1:N1} MB: players wait for it to download. Aim for under 5 MB (shorter, smaller or fewer frames)." -f $s.Name, ($s.Length / 1MB))
+        }
+    }
 
     # upload
     $zipName = Split-Path $zip -Leaf
